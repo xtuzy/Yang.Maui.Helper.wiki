@@ -1,12 +1,11 @@
 | Feature | WPF |
 |---|---|
-Feature	
 Accelerometer
-App Actions	
-App Information	
+|App Actions	|supported|
+|App Information| supported|
 App Theme	
 Barometer	
-Battery	Android 
+Battery	
 Clipboard	
 Color Converters	
 Compass	
@@ -14,7 +13,7 @@ Connectivity
 Contacts	
 Detect Shake	
 |Device Display Information | limited supported|
-Device Information	
+|Device Information	| limited supported|
 Email	
 File Picker	
 File System Helpers	
@@ -34,12 +33,12 @@ Permissions
 Phone Dialer	
 Platform Extensions	
 Preferences	
-Screenshot	
+|Screenshot|supported|
 Secure Storage	
 Share	
 SMS	
 Text-to-Speech	
 Unit Converters	
 Version Tracking	
-Vibrate	Android supported	
+Vibrate	
 Web Authenticator
